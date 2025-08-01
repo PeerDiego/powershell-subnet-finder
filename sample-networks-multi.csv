@@ -1,0 +1,9 @@
+name,subnets,location,description
+Network1,192.168.1.0/24,Office A,Main office network
+Network2,"192.168.2.0/25, 192.168.2.128/25",Office B,Branch office with two subnets
+Network3,10.0.1.0/24 10.0.2.0/24,Data Center,Server networks
+Network4,172.16.10.0/28,DMZ,DMZ network
+Network5,"192.168.1.128/25, 10.5.1.0/24",Office A,Guest and management networks
+Network6,10.5.0.0/16,Remote Site,Remote location
+Network7,"192.168.3.0/24 192.168.4.0/24 192.168.5.0/24",Office C,Multiple department networks
+Network8,"172.16.0.0/24, 172.16.1.0/24",Corporate,Corporate networks

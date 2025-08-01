@@ -1,0 +1,37 @@
+# PowerShell and Windows specific files
+*.tmp
+*.temp
+*~
+$RECYCLE.BIN/
+Thumbs.db
+Desktop.ini
+
+# PowerShell module cache
+PSGetModuleInfo.xml
+
+# Log files
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# User-specific files
+*.user
+*.suo
+*.cache
+
+# IDE files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+
+# Output files (optional - you may want to include sample outputs)
+*_output.csv
+*_results.csv
+filtered_*.csv
+
+# Backup files
+*.bak
+*.backup
